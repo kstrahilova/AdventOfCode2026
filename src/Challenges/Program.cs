@@ -7,17 +7,18 @@ string result = "";
 if (args.Length > 0)
 {
     var command = args[0];
-    // Got an argument so treat as custom command
+    var inputFolder = args.Contains("test-input") ? "TestInput" : "Input";
+    var partTwo = args.Contains("part-two");
 
     try
     {
         switch (command)
         {
             case "1":
-                result = Day1.Solve();
+                result = Day1.Solve(inputFolder, partTwo);
                 break;
             case "2":
-                result = Day2.Solve();
+                result = Day2.Solve(inputFolder, partTwo);
                 break;
         }
     }
@@ -26,7 +27,7 @@ if (args.Length > 0)
         Console.WriteLine($"Command {command} failed");
         throw;
     }
-    Console.WriteLine($"Result for {command} is {result}");
+    Console.WriteLine($"Result for day {command} is {result}");
 }
 else
 {
