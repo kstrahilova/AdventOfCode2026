@@ -1,0 +1,30 @@
+src/Challenges/Program.cs
+  h_c7bb42c50eb860 1-34
+.gitignore
+  h_c7bb42c50eb860 1-2
+src/Challenges/Solutions/Day1.cs
+  h_c7bb42c50eb860 1-9
+src/Utils/Utils.cs
+  h_c7bb42c50eb860 1-5
+src/Challenges/Solutions/Day2.cs
+  h_c7bb42c50eb860 1-9
+AdventOfCode.slnx
+  h_c7bb42c50eb860 1-6
+src/Challenges/Challenges.csproj
+  h_c7bb42c50eb860 1-10
+src/Challenges/Properties/launchSettings.json
+  h_c7bb42c50eb860 1-23
+src/Utils/Utils.csproj
+  h_c7bb42c50eb860 1-9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.10",
+  "base_commit_sha": "bcf0df098324560d642326bae7e127108e512510",
+  "prompts": {},
+  "humans": {
+    "h_c7bb42c50eb860": {
+      "author": "kstrahilova <kstrahilova@gmail.com>"
+    }
+  }
+}
