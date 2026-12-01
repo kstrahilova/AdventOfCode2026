@@ -1,0 +1,14 @@
+README.md
+  h_4400966ce76abc 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.10",
+  "base_commit_sha": "a6e820aa9add82242d2846e6d56dab0b4f91cb13",
+  "prompts": {},
+  "humans": {
+    "h_4400966ce76abc": {
+      "author": "Karolina Strahilova <karolina.strahilova@wolfpackit.nl>"
+    }
+  }
+}
