@@ -1,0 +1,23 @@
+src/Challenges/Program.cs
+  h_c7bb42c50eb860 10
+  h_c7bb42c50eb860 11,18,21,30
+src/Challenges/TestInput/Day1.txt
+  h_c7bb42c50eb860 1-21
+src/Challenges/Input/Day1.txt
+  h_c7bb42c50eb860 1-2001
+src/Challenges/Solutions/Day2.cs
+  h_c7bb42c50eb860 4,6
+src/Challenges/Solutions/Day1.cs
+  h_c7bb42c50eb860 4,6-8,10-36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.10",
+  "base_commit_sha": "0f6b5734ac96849256090920298f736cab5ac564",
+  "prompts": {},
+  "humans": {
+    "h_c7bb42c50eb860": {
+      "author": "kstrahilova <kstrahilova@gmail.com>"
+    }
+  }
+}
